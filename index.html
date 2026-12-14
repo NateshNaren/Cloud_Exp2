@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple text generator built with HTML, CSS and JavaScript.">
+  <title>Dynamic Text Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <span class="eyebrow">A SIMPLE STATIC WEB APP</span>
+      <h1>Dynamic Text Generator</h1>
+      <p>Type something, customize its appearance, and generate a live preview.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="customize-title">
+      <h2 id="customize-title">Customize your text</h2>
+      <form id="textForm">
+        <label for="userText">Enter your text</label>
+        <textarea id="userText" rows="4" placeholder="Type your text here..." required>Hello, Azure!</textarea>
+
+        <div class="field-grid">
+          <div>
+            <label for="fontSize">Font size</label>
+            <select id="fontSize">
+              <option value="16">Small</option>
+              <option value="24" selected>Medium</option>
+              <option value="36">Large</option>
+              <option value="48">Extra large</option>
+            </select>
+          </div>
+          <div>
+            <label for="fontFamily">Font style</label>
+            <select id="fontFamily">
+              <option value="Arial, sans-serif">Arial</option>
+              <option value="Georgia, serif">Georgia</option>
+              <option value="'Courier New', monospace">Courier New</option>
+              <option value="Verdana, sans-serif">Verdana</option>
+            </select>
+          </div>
+          <div>
+            <label for="textColor">Text color</label>
+            <input id="textColor" type="color" value="#172554">
+          </div>
+          <div>
+            <label for="backgroundColor">Background color</label>
+            <input id="backgroundColor" type="color" value="#fef08a">
+          </div>
+        </div>
+        <button type="submit">Generate preview</button>
+        <p class="hint">Your preview updates when you press the button.</p>
+      </form>
+    </section>
+
+    <section class="preview-section" aria-live="polite">
+      <div class="preview-heading">
+        <h2>Live preview</h2>
+        <span class="preview-tag">OUTPUT</span>
+      </div>
+      <div id="preview" class="preview">Hello, Azure!</div>
+    </section>
+    <footer>Built with HTML, CSS and JavaScript · Ready for Azure Static Web Apps</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
